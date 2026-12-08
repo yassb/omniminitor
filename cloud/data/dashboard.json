@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:58:39.812Z",
+  "generatedAt": "2026-12-08T20:32:12.656Z",
   "targetCycle": "2026-2027",
   "lastScan": {
-    "startedAt": "2026-12-07T21:56:19.576Z",
-    "completedAt": "2026-12-07T21:58:39.753Z",
+    "startedAt": "2026-12-08T20:30:15.571Z",
+    "completedAt": "2026-12-08T20:32:12.600Z",
     "status": "completed-with-errors",
     "sitesChecked": 34,
-    "healthySites": 28,
-    "matchesFound": 23,
+    "healthySites": 27,
+    "matchesFound": 22,
     "newOpportunities": 0,
     "telegramSent": 0,
     "telegramError": null,
-    "durationMs": 140177
+    "durationMs": 117029
   },
   "stats": {
     "opportunities": 35,
@@ -20,7 +20,7 @@
     "unknown": 18,
     "closed": 12,
     "sources": 34,
-    "healthySources": 28,
+    "healthySources": 27,
     "nextDeadline": null
   },
   "alerts": {
@@ -59,7 +59,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-11-30T21:29:12.817Z",
-      "lastSeenAt": "2026-12-07T21:57:15.015Z",
+      "lastSeenAt": "2026-12-08T20:31:00.869Z",
       "initialDone": false
     },
     {
@@ -167,7 +167,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-09-24T12:49:50.445Z",
-      "lastSeenAt": "2026-12-07T21:58:22.698Z",
+      "lastSeenAt": "2026-12-08T20:31:52.428Z",
       "initialDone": false
     },
     {
@@ -205,7 +205,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-09-16T12:41:44.182Z",
-      "lastSeenAt": "2026-12-07T21:58:19.630Z",
+      "lastSeenAt": "2026-12-08T20:31:49.853Z",
       "initialDone": false
     },
     {
@@ -242,7 +242,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-09-05T11:20:25.471Z",
-      "lastSeenAt": "2026-12-07T21:58:18.938Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -374,7 +374,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-08-25T08:02:55.465Z",
-      "lastSeenAt": "2026-12-07T21:58:18.938Z",
+      "lastSeenAt": "2026-12-08T20:31:49.199Z",
       "initialDone": false
     },
     {
@@ -581,7 +581,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-07-31 21:59:28",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -618,7 +618,7 @@
       "daysRemaining": null,
       "sortGroup": 1,
       "firstSeenAt": "2026-07-31 21:59:24",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -682,10 +682,10 @@
       },
       "status": "Closed",
       "deadline": "2026-10-13",
-      "daysRemaining": -55,
+      "daysRemaining": -56,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-12 16:44:34",
-      "lastSeenAt": "2026-12-07T21:58:19.215Z",
+      "lastSeenAt": "2026-12-08T20:31:49.447Z",
       "initialDone": false
     },
     {
@@ -728,10 +728,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-30",
-      "daysRemaining": -68,
+      "daysRemaining": -69,
       "sortGroup": 3,
       "firstSeenAt": "2026-09-19T11:59:35.733Z",
-      "lastSeenAt": "2026-12-07T21:58:18.938Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -772,10 +772,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-19",
-      "daysRemaining": -79,
+      "daysRemaining": -80,
       "sortGroup": 3,
       "firstSeenAt": "2026-09-05T11:20:25.471Z",
-      "lastSeenAt": "2026-12-07T21:58:20.497Z",
+      "lastSeenAt": "2026-12-08T20:31:50.316Z",
       "initialDone": false
     },
     {
@@ -806,10 +806,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-19",
-      "daysRemaining": -79,
+      "daysRemaining": -80,
       "sortGroup": 3,
       "firstSeenAt": "2026-09-05T11:20:25.471Z",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -845,7 +845,7 @@
       },
       "status": "Closed",
       "deadline": "2026-09-12",
-      "daysRemaining": -86,
+      "daysRemaining": -87,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-12 16:44:09",
       "lastSeenAt": "2026-09-19T11:59:35.734Z",
@@ -884,10 +884,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-10",
-      "daysRemaining": -88,
+      "daysRemaining": -89,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-12 16:44:08",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -918,10 +918,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-08",
-      "daysRemaining": -90,
+      "daysRemaining": -91,
       "sortGroup": 3,
       "firstSeenAt": "2026-07-31 21:59:41",
-      "lastSeenAt": "2026-12-07T21:58:22.699Z",
+      "lastSeenAt": "2026-12-08T20:31:52.428Z",
       "initialDone": false
     },
     {
@@ -960,10 +960,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-08",
-      "daysRemaining": -90,
+      "daysRemaining": -91,
       "sortGroup": 3,
       "firstSeenAt": "2026-07-31 21:59:28",
-      "lastSeenAt": "2026-12-07T21:58:18.938Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -995,10 +995,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-04",
-      "daysRemaining": -94,
+      "daysRemaining": -95,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-16T07:49:48.157Z",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -1028,10 +1028,10 @@
       },
       "status": "Closed",
       "deadline": "2026-09-03",
-      "daysRemaining": -95,
+      "daysRemaining": -96,
       "sortGroup": 3,
       "firstSeenAt": "2026-07-31 21:59:32",
-      "lastSeenAt": "2026-12-07T21:58:21.051Z",
+      "lastSeenAt": "2026-12-08T20:31:51.060Z",
       "initialDone": false
     },
     {
@@ -1069,10 +1069,10 @@
       },
       "status": "Closed",
       "deadline": "2026-08-25",
-      "daysRemaining": -104,
+      "daysRemaining": -105,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-12 16:44:09",
-      "lastSeenAt": "2026-12-07T21:58:18.939Z",
+      "lastSeenAt": "2026-12-08T20:31:49.200Z",
       "initialDone": false
     },
     {
@@ -1105,7 +1105,7 @@
       },
       "status": "Closed",
       "deadline": "2026-08-23",
-      "daysRemaining": -106,
+      "daysRemaining": -107,
       "sortGroup": 3,
       "firstSeenAt": "2026-08-12 16:44:25",
       "lastSeenAt": "2026-08-12 16:44:25",
@@ -1150,7 +1150,7 @@
       "daysRemaining": null,
       "sortGroup": 4,
       "firstSeenAt": "2026-07-31 21:59:24",
-      "lastSeenAt": "2026-12-07T21:58:19.630Z",
+      "lastSeenAt": "2026-12-08T20:31:49.853Z",
       "initialDone": true
     },
     {
@@ -1306,8 +1306,8 @@
       "url": "https://e-candidature.uca.ma/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:56:28.563Z",
-      "durationMs": 8988,
+      "checkedAt": "2026-12-08T20:30:19.983Z",
+      "durationMs": 4412,
       "error": null
     },
     {
@@ -1315,8 +1315,8 @@
       "url": "https://www.uca.ma/flam/fr/news/candidature-aux-masters-pour-lannee-universitaire-20262027",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:56:35.860Z",
-      "durationMs": 7296,
+      "checkedAt": "2026-12-08T20:30:25.542Z",
+      "durationMs": 5559,
       "error": null
     },
     {
@@ -1324,8 +1324,8 @@
       "url": "https://e-candidature.uca.ma/master.fla/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:56:36.182Z",
-      "durationMs": 322,
+      "checkedAt": "2026-12-08T20:30:25.840Z",
+      "durationMs": 298,
       "error": null
     },
     {
@@ -1333,8 +1333,8 @@
       "url": "https://e-candidature.uca.ma/master.flsh/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:56:44.743Z",
-      "durationMs": 8561,
+      "checkedAt": "2026-12-08T20:30:32.448Z",
+      "durationMs": 6608,
       "error": null
     },
     {
@@ -1342,8 +1342,8 @@
       "url": "https://e-candidature.uca.ma/master.ens/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:56:45.733Z",
-      "durationMs": 990,
+      "checkedAt": "2026-12-08T20:30:33.830Z",
+      "durationMs": 1382,
       "error": null
     },
     {
@@ -1351,8 +1351,8 @@
       "url": "https://flsh.uca.ma/linguistics-and-advanced-english-studies/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:56:55.550Z",
-      "durationMs": 9817,
+      "checkedAt": "2026-12-08T20:30:38.965Z",
+      "durationMs": 5135,
       "error": null
     },
     {
@@ -1360,8 +1360,8 @@
       "url": "https://www.uca.ma/fr/formations/formation-initiale/linguistics-and-advanced-english-studies",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:04.330Z",
-      "durationMs": 8780,
+      "checkedAt": "2026-12-08T20:30:48.827Z",
+      "durationMs": 9862,
       "error": null
     },
     {
@@ -1369,8 +1369,8 @@
       "url": "https://ens.uca.ma/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:12.209Z",
-      "durationMs": 7879,
+      "checkedAt": "2026-12-08T20:30:58.666Z",
+      "durationMs": 9839,
       "error": null
     },
     {
@@ -1378,8 +1378,8 @@
       "url": "https://esrft.ma/",
       "status": "ok",
       "matches": 2,
-      "checkedAt": "2026-12-07T21:57:15.015Z",
-      "durationMs": 2806,
+      "checkedAt": "2026-12-08T20:31:00.869Z",
+      "durationMs": 2203,
       "error": null
     },
     {
@@ -1387,8 +1387,8 @@
       "url": "https://fse.um5.ac.ma/",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:21.067Z",
-      "durationMs": 6052,
+      "checkedAt": "2026-12-08T20:31:03.802Z",
+      "durationMs": 2933,
       "error": "fetch failed"
     },
     {
@@ -1396,8 +1396,8 @@
       "url": "https://ens.um5.ac.ma/affiche-annonce-22",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:25.190Z",
-      "durationMs": 4123,
+      "checkedAt": "2026-12-08T20:31:07.754Z",
+      "durationMs": 3952,
       "error": "fetch failed"
     },
     {
@@ -1405,26 +1405,26 @@
       "url": "https://ens.um5.ac.ma/coordonnateurs-des-filieres",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:32.890Z",
-      "durationMs": 7700,
+      "checkedAt": "2026-12-08T20:31:12.071Z",
+      "durationMs": 4317,
       "error": "fetch failed"
     },
     {
       "name": "ENS Meknes - English Masters",
       "url": "https://www.ens.umi.ac.ma/formations/master/",
-      "status": "ok",
-      "matches": 1,
-      "checkedAt": "2026-12-07T21:57:41.420Z",
-      "durationMs": 8530,
-      "error": null
+      "status": "error",
+      "matches": 0,
+      "checkedAt": "2026-12-08T20:31:15.198Z",
+      "durationMs": 3127,
+      "error": "fetch failed"
     },
     {
       "name": "ENS Meknes - Official Registration Portal",
       "url": "https://ens-umi-inscription.com/",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:42.921Z",
-      "durationMs": 1501,
+      "checkedAt": "2026-12-08T20:31:16.688Z",
+      "durationMs": 1490,
       "error": "fetch failed"
     },
     {
@@ -1432,8 +1432,8 @@
       "url": "https://www.uiz.ac.ma/node/182",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:46.891Z",
-      "durationMs": 3970,
+      "checkedAt": "2026-12-08T20:31:22.524Z",
+      "durationMs": 5836,
       "error": null
     },
     {
@@ -1441,8 +1441,8 @@
       "url": "https://www.uae.ac.ma/formations/flsh/interdisciplinary-studies-english-language-culture-literature-options-1",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:50.001Z",
-      "durationMs": 3110,
+      "checkedAt": "2026-12-08T20:31:25.703Z",
+      "durationMs": 3179,
       "error": "fetch failed"
     },
     {
@@ -1450,8 +1450,8 @@
       "url": "https://fshs.uit.ac.ma/%D8%A7%D9%84%D8%B4%D8%B9%D8%A8/%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D8%AA%D8%B1/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:57:56.719Z",
-      "durationMs": 6718,
+      "checkedAt": "2026-12-08T20:31:32.013Z",
+      "durationMs": 6310,
       "error": null
     },
     {
@@ -1459,8 +1459,8 @@
       "url": "https://www.ump.ma/fr/licence-professionnelle-lp",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:05.881Z",
-      "durationMs": 9162,
+      "checkedAt": "2026-12-08T20:31:35.610Z",
+      "durationMs": 3597,
       "error": null
     },
     {
@@ -1468,8 +1468,8 @@
       "url": "https://www-flash.uh1.ac.ma/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:17.508Z",
-      "durationMs": 11627,
+      "checkedAt": "2026-12-08T20:31:48.298Z",
+      "durationMs": 12688,
       "error": null
     },
     {
@@ -1477,8 +1477,8 @@
       "url": "https://www.almaster-maroc.com/",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:58:18.225Z",
-      "durationMs": 717,
+      "checkedAt": "2026-12-08T20:31:48.630Z",
+      "durationMs": 332,
       "error": null
     },
     {
@@ -1486,8 +1486,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FLSH",
       "status": "ok",
       "matches": 10,
-      "checkedAt": "2026-12-07T21:58:18.939Z",
-      "durationMs": 714,
+      "checkedAt": "2026-12-08T20:31:49.200Z",
+      "durationMs": 570,
       "error": null
     },
     {
@@ -1495,8 +1495,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FLA",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:58:19.215Z",
-      "durationMs": 276,
+      "checkedAt": "2026-12-08T20:31:49.447Z",
+      "durationMs": 247,
       "error": null
     },
     {
@@ -1504,8 +1504,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FLLA",
       "status": "ok",
       "matches": 2,
-      "checkedAt": "2026-12-07T21:58:19.630Z",
-      "durationMs": 415,
+      "checkedAt": "2026-12-08T20:31:49.853Z",
+      "durationMs": 406,
       "error": null
     },
     {
@@ -1513,8 +1513,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FSHS",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:20.024Z",
-      "durationMs": 394,
+      "checkedAt": "2026-12-08T20:31:50.089Z",
+      "durationMs": 236,
       "error": null
     },
     {
@@ -1522,8 +1522,8 @@
       "url": "https://www.almaster-maroc.com/search/label/ESRFT",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:58:20.497Z",
-      "durationMs": 473,
+      "checkedAt": "2026-12-08T20:31:50.316Z",
+      "durationMs": 227,
       "error": null
     },
     {
@@ -1531,8 +1531,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FLASH",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:20.751Z",
-      "durationMs": 254,
+      "checkedAt": "2026-12-08T20:31:50.670Z",
+      "durationMs": 354,
       "error": null
     },
     {
@@ -1540,8 +1540,8 @@
       "url": "https://www.almaster-maroc.com/search/label/FSE",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:58:21.051Z",
-      "durationMs": 300,
+      "checkedAt": "2026-12-08T20:31:51.060Z",
+      "durationMs": 390,
       "error": null
     },
     {
@@ -1549,8 +1549,8 @@
       "url": "https://www.licence-professionnelle-maroc.com/",
       "status": "ok",
       "matches": 1,
-      "checkedAt": "2026-12-07T21:58:21.716Z",
-      "durationMs": 665,
+      "checkedAt": "2026-12-08T20:31:51.478Z",
+      "durationMs": 418,
       "error": null
     },
     {
@@ -1558,8 +1558,8 @@
       "url": "https://www.licence-professionnelle-maroc.com/search/label/Licence%20Professionnelle",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:22.257Z",
-      "durationMs": 541,
+      "checkedAt": "2026-12-08T20:31:52.012Z",
+      "durationMs": 534,
       "error": null
     },
     {
@@ -1567,8 +1567,8 @@
       "url": "https://www.licence-professionnelle-maroc.com/search/label/FLSH",
       "status": "ok",
       "matches": 2,
-      "checkedAt": "2026-12-07T21:58:22.699Z",
-      "durationMs": 442,
+      "checkedAt": "2026-12-08T20:31:52.428Z",
+      "durationMs": 416,
       "error": null
     },
     {
@@ -1576,8 +1576,8 @@
       "url": "https://www.licence-professionnelle-maroc.com/search/label/FLASH",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:23.093Z",
-      "durationMs": 394,
+      "checkedAt": "2026-12-08T20:31:52.725Z",
+      "durationMs": 297,
       "error": null
     },
     {
@@ -1585,8 +1585,8 @@
       "url": "https://www.fsdm.usmba.ac.ma/News/1218/show",
       "status": "error",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:25.880Z",
-      "durationMs": 2787,
+      "checkedAt": "2026-12-08T20:31:55.500Z",
+      "durationMs": 2775,
       "error": "HTTP 404"
     },
     {
@@ -1594,8 +1594,8 @@
       "url": "https://www.fpbm.ma/new/concours/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:34.150Z",
-      "durationMs": 8269,
+      "checkedAt": "2026-12-08T20:32:05.730Z",
+      "durationMs": 10230,
       "error": null
     },
     {
@@ -1603,12 +1603,24 @@
       "url": "https://fpl.ac.ma/site/category/parcours-dexcellence/",
       "status": "ok",
       "matches": 0,
-      "checkedAt": "2026-12-07T21:58:39.745Z",
-      "durationMs": 5595,
+      "checkedAt": "2026-12-08T20:32:12.593Z",
+      "durationMs": 6863,
       "error": null
     }
   ],
   "runs": [
+    {
+      "startedAt": "2026-12-08T20:30:15.571Z",
+      "completedAt": "2026-12-08T20:32:12.600Z",
+      "status": "completed-with-errors",
+      "sitesChecked": 34,
+      "healthySites": 27,
+      "matchesFound": 22,
+      "newOpportunities": 0,
+      "telegramSent": 0,
+      "telegramError": null,
+      "durationMs": 117029
+    },
     {
       "startedAt": "2026-12-07T21:56:19.576Z",
       "completedAt": "2026-12-07T21:58:39.753Z",
@@ -1716,18 +1728,6 @@
       "telegramSent": 0,
       "telegramError": null,
       "durationMs": 122110
-    },
-    {
-      "startedAt": "2026-11-27T18:14:14.575Z",
-      "completedAt": "2026-11-27T18:15:34.153Z",
-      "status": "completed-with-errors",
-      "sitesChecked": 34,
-      "healthySites": 28,
-      "matchesFound": 20,
-      "newOpportunities": 0,
-      "telegramSent": 0,
-      "telegramError": null,
-      "durationMs": 79578
     }
   ]
 }
